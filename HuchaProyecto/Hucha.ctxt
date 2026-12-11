@@ -1,0 +1,8 @@
+#BlueJ class context
+#Fri Dec 11 13:22:22 WET 2026
+comment0.target=Hucha
+comment1.params=dinero
+comment1.target=void meterDinero(int)
+comment2.target=java.lang.String consultar()
+comment3.target=void cambiarMoneda()
+numComments=4
